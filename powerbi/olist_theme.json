@@ -1,0 +1,14 @@
+{
+    "name": "Olist Marketplace Intelligence",
+    "dataColors": [
+        "#369B87",
+        "#51A0BD",
+        "#163849",
+        "#E6A347",
+        "#8D9FAE",
+        "#C95D63"
+    ],
+    "background": "#F5F7FA",
+    "foreground": "#163849",
+    "tableAccent": "#369B87"
+}

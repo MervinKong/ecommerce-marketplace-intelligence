@@ -221,3 +221,38 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Exclude datasets from GitHub
+data/raw/
+data/processed/
+
+# Exclude raw and processed datasets
+data/raw/
+data/processed/
+
+# Exclude archived Shopee data and reports
+archive/
+
+# Exclude credentials
+.env
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Raw and processed datasets
+data/
+
+# Power BI files containing imported data
+*.pbix
+
+# Temporary files
+*.tmp
+
