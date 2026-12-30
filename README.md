@@ -11,6 +11,9 @@ The project analyses approximately 100,000 historical orders
 to identify business opportunities across sales, products,
 customer behaviour, seller performance and logistics.
 
+### Executive Overview
+![Executive Overview](docs/screenshots/executive_overview.png)
+
 ## Technology Stack
 
 - Python (Pandas, data processing and ETL)
@@ -182,9 +185,6 @@ Note: The `py` command is intended for Windows users.
 Use `python` or `python3` on other operating systems.
 
 ## Dashboard Previews
-
-### Executive Overview
-![Executive Overview](docs/screenshots/executive_overview.png)
 
 ### Product Performance
 ![Product Performance](docs/screenshots/product_performance.png)
