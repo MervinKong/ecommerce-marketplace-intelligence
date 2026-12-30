@@ -61,3 +61,53 @@ WHERE order_status = 'delivered'
 AND merchandise_value IS NOT NULL
 
 GROUP BY customer_unique_id;
+
+--Step 48
+-- Identify the top quartile of customer spending
+WITH spending_threshold AS (
+    SELECT
+        PERCENTILE_CONT(0.75)
+        WITHIN GROUP (ORDER BY monetary)
+        AS high_value_threshold
+    FROM vw_customer_rfm
+),
+
+-- Assign customers to mutually exclusive segments
+customer_segments AS (
+    SELECT
+        *,
+        CASE
+            WHEN frequency >= 2
+                AND recency <= 90
+                THEN 'Active repeat customers'
+
+            WHEN frequency >= 2
+                AND recency > 90
+                THEN 'Inactive repeat customers'
+
+            WHEN monetary >= (
+                SELECT high_value_threshold
+                FROM spending_threshold
+            )
+                THEN 'High-value one-time customers'
+
+            WHEN recency <= 90
+                THEN 'Recent one-time customers'
+
+            ELSE 'Other one-time customers'
+
+        END AS customer_segment
+
+    FROM vw_customer_rfm
+)
+
+SELECT
+    customer_segment,
+    COUNT(*) AS customer_count,
+    ROUND(SUM(monetary), 2) AS total_gmv,
+    ROUND(AVG(monetary), 2) AS average_customer_spending
+
+FROM customer_segments
+
+GROUP BY customer_segment
+ORDER BY total_gmv DESC;

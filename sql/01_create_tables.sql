@@ -1,3 +1,5 @@
+-- psql -U postgres -d ecommerce_analysis
+-- Step 18
 -- Create table to store customer records
 CREATE TABLE customers (
     customer_id VARCHAR(32) PRIMARY KEY,
@@ -7,6 +9,7 @@ CREATE TABLE customers (
     customer_state VARCHAR(2)
 );
 
+-- Step 19
 -- Create table to store order information
 CREATE TABLE orders (
     order_id VARCHAR(32) PRIMARY KEY,
