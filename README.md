@@ -180,3 +180,20 @@ Compare the SQL results against the Power BI report.
 
 Note: The `py` command is intended for Windows users.
 Use `python` or `python3` on other operating systems.
+
+## Dashboard Previews
+
+### Executive Overview
+![Executive Overview](docs/screenshots/executive_overview.png)
+
+### Product Performance
+![Product Performance](docs/screenshots/product_performance.png)
+
+### Customer Intelligence
+![Customer Intelligence](docs/screenshots/customer_intelligence.png)
+
+### Seller Performance
+![Seller Performance](docs/screenshots/seller_performance.png)
+
+### Logistics Performance
+![Logistics Performance](docs/screenshots/logistics_performance.png)
