@@ -72,6 +72,11 @@ The report consists of five interactive pages:
 4. Seller Performance
 5. Logistics Performance
 
+- [Data Model Documentation](powerbi/model.md)
+- [DAX Measures](powerbi/measures.dax)
+- [SQL Analysis Scripts](sql/)
+- [Python ETL Scripts](scripts/)
+
 ## Key Business Findings
 
 - Only 3% of customers made multiple purchases during
